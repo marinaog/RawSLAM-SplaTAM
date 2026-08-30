@@ -2,17 +2,20 @@ import os
 import signal
 import subprocess
 
-num_runs = 1
+num_runs = 2
 args = []
 for run_num in range(num_runs):
-    for scene in ["kitchen", "coat_rack", "nerdy_robot"]:
+    for scene in ["coffee"]:
         script_args = [f"configs/rawslam/{scene}_srgb_l1.py"]
         log_file = f"prints/{scene}_raw_logexp{run_num}"
-        args.append((script_args, log_file))
+       # args.append((script_args, log_file))
         script_args = [f"configs/rawslam/{scene}_raw_logexp.py"]
         log_file = f"prints/{scene}_raw_logexp{run_num}"
         args.append((script_args, log_file))
-
+scene="small_city"
+script_args = [f"configs/rawslam/{scene}_raw_logexp.py"]
+log_file = f"prints/{scene}_raw_logexp{run_num}"
+args.append((script_args, log_file))
 script = "scripts/splatam.py"
 os.makedirs("prints", exist_ok=True)
 
