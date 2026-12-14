@@ -11,4 +11,4 @@ torchmetrics
 cyclonedds
 pytorch-msssim
 plyfile==0.8.1
-git+https://github.com/marinaog/My-diff-gaussian-rasterization-w-depth-SplaTAM.git@1c3eb6025cad0f9978abcfd61290a3794edbd55e
+git+https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-depth.git@1c3eb6025cad0f9978abcfd61290a3794edbd55e
